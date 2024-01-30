@@ -38,7 +38,7 @@ In addition to the USB key drive image, three network traces are also available 
 ![image](https://github.com/NANDITHA90/CYBER-FORENSICS-Labs/assets/85455463/ebec088a-7e56-463e-9d8a-3a25ad2c408a)
 ![image](https://github.com/NANDITHA90/CYBER-FORENSICS-Labs/assets/85455463/a5ce4a4b-00e1-4eb0-af1c-f32ca052e93f)
 
-### F201.1
+### TASK-1 : F201.1
  
   - 1st Portion of **SHA1**
 
@@ -88,7 +88,7 @@ In addition to the USB key drive image, three network traces are also available 
 
 ![image](https://github.com/NANDITHA90/CYBER-FORENSICS-Labs/assets/85455463/05746dc0-1c53-4f86-bafb-d469af5e8e88)
 
-### F201.2
+### TASK-2 : F201.2
  
   - **MOTHER** & **CHILD** **RHINO** 🦏 
 
@@ -117,7 +117,7 @@ In addition to the USB key drive image, three network traces are also available 
 
 ![image](https://github.com/NANDITHA90/CYBER-FORENSICS-Labs/assets/85455463/6810f3f9-9a4b-463b-bf29-905c220a2da8)
 
-### F201.3
+### TASK-3 : F201.3
  
   - **Reading** the **Diary**
   - The **application/msword** file is a diary
@@ -127,7 +127,7 @@ In addition to the USB key drive image, three network traces are also available 
 ![image](https://github.com/NANDITHA90/CYBER-FORENSICS-Labs/assets/85455463/173f2dec-e3dd-4559-bcbc-1977b17acad1)
 
 
-### F201.4
+### TASK-4 : F201.4
  
   - **EMAIL ADDRESS**
 
