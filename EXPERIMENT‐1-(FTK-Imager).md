@@ -1,0 +1,84 @@
+# DISK IMAGING USING FTK IMAGER
+
+- Copying image from **SOURCE(S)** to a **TARGET(T)** Device`     :    `**(S)--------------------COPY IMG-------------------->(T)**
+
+- About :
+
+  - Create Forensic Image
+  - Check Integrity of Data
+  - Analyse Forensic Image
+
+- **FTK**
+
+  - Copies Data Bit-by-Bit 
+  - Handles Slack Space (Unallocated Space in storage system)
+    - May contain remnants (of Deleted files)
+    - Can Reveal Hidden Artifacts (Metadata)
+    - Indicates User Activity
+
+
+## (a) Creating Disk Image
+
+![image](https://github.com/NANDITHA90/CYBER-FORENSICS-Labs/assets/85455463/a46de2b5-650d-403b-872b-b6b5aca162eb)
+
+- Steps 
+
+  - Go to : File
+
+![image](https://github.com/NANDITHA90/CYBER-FORENSICS-Labs/assets/85455463/831402c5-2725-46ef-85ec-ff5b7eb885ab)
+
+  - Select : Create Disk Image
+
+![image](https://github.com/NANDITHA90/CYBER-FORENSICS-Labs/assets/85455463/0e76fb22-808a-4eed-8ad5-1e2f1ccae3c8)
+
+  - Select : Physical 
+
+![image](https://github.com/NANDITHA90/CYBER-FORENSICS-Labs/assets/85455463/e3c9efbb-c08d-4198-bcc0-65ecbd68ecb9)
+
+  - Select the USB Drive 
+
+![image](https://github.com/NANDITHA90/CYBER-FORENSICS-Labs/assets/85455463/d6f8d8dd-e6ac-4d28-a4fa-f90f7bf07f75)
+
+  - Click : FINISH
+  - Click : ADD
+
+![image](https://github.com/NANDITHA90/CYBER-FORENSICS-Labs/assets/85455463/bdf5a5e5-61f1-4ac3-997e-43db88a11b53)
+
+  - Select : Raw
+
+![image](https://github.com/NANDITHA90/CYBER-FORENSICS-Labs/assets/85455463/4c962cbb-ac01-4385-8176-566bc0988157)
+
+  - Add Details
+
+![image](https://github.com/NANDITHA90/CYBER-FORENSICS-Labs/assets/85455463/ee35567c-59dc-44ad-89e5-36a49d6fdeb4)
+
+  - Select Image Destination
+
+![image](https://github.com/NANDITHA90/CYBER-FORENSICS-Labs/assets/85455463/db681d68-60f4-4a4c-9869-fdfc139f52ce)
+
+  - Image Destination got Added 
+
+![image](https://github.com/NANDITHA90/CYBER-FORENSICS-Labs/assets/85455463/a9d68648-5b6c-48c8-9d64-34c856646837)
+
+> Click : `START`
+
+  - Creating Image
+
+![image](https://github.com/NANDITHA90/CYBER-FORENSICS-Labs/assets/85455463/79eb2461-888f-4dd7-81b5-fc650617871a)
+
+> Creating Disk Image can take some time.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
