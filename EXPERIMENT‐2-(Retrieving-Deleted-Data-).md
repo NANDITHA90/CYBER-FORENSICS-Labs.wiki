@@ -1,5 +1,15 @@
 # RETRIEVING DELETED DATA
 
+- **Deleted files** can be **recovered** from the Physical Drives.
+
+- The Deleted files are available in the `Evidence Tree`.
+
+- We can **Recover** and **Preserve** them from the Evidence Tree.
+
+- **Hash** can also be generated.
+
+- **Slack Space** is also available.
+
 ## Adding Evidence
 
 ### (a) Files
@@ -35,6 +45,9 @@
 ![image](https://github.com/NANDITHA90/CYBER-FORENSICS-Labs/assets/85455463/bfbc0e7a-40b1-4937-84ad-d47a7e66f80a)
 
 
+- **SLACK SPACE** : We can also observe that **Unallocated Space** is also available 
+
+![image](https://github.com/NANDITHA90/CYBER-FORENSICS-Labs/assets/85455463/ab068600-13da-4204-bdeb-e6b2142a1d83)
 
 
 
