@@ -40,11 +40,13 @@
 
 > Click : **FINISH**
 
+### (e) Evidence Tree
+
 - Now in the `Evidence Tree`, We can observe the **Deleted files**
 
 ![image](https://github.com/NANDITHA90/CYBER-FORENSICS-Labs/assets/85455463/bfbc0e7a-40b1-4937-84ad-d47a7e66f80a)
 
-> SLACK SPACE
+### (f) Slack Space
 
 - **SLACK SPACE** : We can also observe that **Unallocated Space** is also available 
 
