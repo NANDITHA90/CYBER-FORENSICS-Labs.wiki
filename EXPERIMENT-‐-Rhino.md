@@ -3,6 +3,9 @@
 **CB.SC.P2CS23018**
 
 
+***
+
+
 # SCENARIO
 
 The City of New Orleans passed a Law in 2004 making possession of 9 or more unique rhinoceros’ images a serious crime. The network administrator at the University of New Orleans recently alerted police when his instance of RHINOVORE flagged illegal rhino traffic. Evidence in the case includes a computer and USB key seized from one of the University labs. Unfortunately, the computer had no hard drive. The USB key was imaged and a copy of the dd image is the case1.zip file you’ve been given.
