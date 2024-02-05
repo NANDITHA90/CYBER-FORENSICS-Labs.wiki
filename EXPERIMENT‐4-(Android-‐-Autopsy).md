@@ -91,6 +91,27 @@
 ![image](https://github.com/NANDITHA90/CYBER-FORENSICS-Labs/assets/85455463/3e68f456-5d40-45ab-8ea2-3820c9b5d89f)
 
 
+## Examining the Evidence
+
+- In the left pane of Autopsy, in the `Data Artifacts` section, useful data from Android appears
+  - Phone calls
+  - Messages
+  - Web searches, etc..
+
+![image](https://github.com/NANDITHA90/CYBER-FORENSICS-Labs/assets/85455463/40497719-4ecc-4707-92cb-c5ee9103677f)
+
+### TASk-1 - What is the most recently installed app? 
+
+> Recently Installed App : **USNA**
+
+![image](https://github.com/NANDITHA90/CYBER-FORENSICS-Labs/assets/85455463/0c769862-4470-4b39-8990-e93dd61c68cd)
+
+
+### TASK-2 - What website was viewed at 14:52:39 PDT on Oct 8, 2022? 
+
+> Recently Viewed Website URL : `https://www.yahoo.com/`
+
+![image](https://github.com/NANDITHA90/CYBER-FORENSICS-Labs/assets/85455463/185fc495-9063-4bc7-9202-f7a7c77a2087)
 
 
 
