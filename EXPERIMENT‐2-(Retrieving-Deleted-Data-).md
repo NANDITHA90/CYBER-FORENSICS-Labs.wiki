@@ -44,6 +44,7 @@
 
 ![image](https://github.com/NANDITHA90/CYBER-FORENSICS-Labs/assets/85455463/bfbc0e7a-40b1-4937-84ad-d47a7e66f80a)
 
+> SLACK SPACE
 
 - **SLACK SPACE** : We can also observe that **Unallocated Space** is also available 
 
