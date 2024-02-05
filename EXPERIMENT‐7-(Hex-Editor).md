@@ -44,7 +44,7 @@
 
 > FF D8 FF E0 -----> **JPG File**
 
-> 89 --------------> PNG Always starts with Hexadecimal Value (PNG File Signature)
+> 89 ---------------> PNG Always starts with Hexadecimal Value (PNG File Signature)
 
 > 0D 0A -----------> Carriage
 
