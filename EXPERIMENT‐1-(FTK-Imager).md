@@ -23,40 +23,40 @@
 
 - Steps 
 
-  - Go to : File
+  - Go to : `File`
 
 ![image](https://github.com/NANDITHA90/CYBER-FORENSICS-Labs/assets/85455463/831402c5-2725-46ef-85ec-ff5b7eb885ab)
 
-  - Select : Create Disk Image
+  - Select : `Create Disk Image`
 
 ![image](https://github.com/NANDITHA90/CYBER-FORENSICS-Labs/assets/85455463/0e76fb22-808a-4eed-8ad5-1e2f1ccae3c8)
 
-  - Select : Physical 
+  - Select : `Physical` 
 
 ![image](https://github.com/NANDITHA90/CYBER-FORENSICS-Labs/assets/85455463/e3c9efbb-c08d-4198-bcc0-65ecbd68ecb9)
 
-  - Select the USB Drive 
+  - Select the **USB** Drive 
 
 ![image](https://github.com/NANDITHA90/CYBER-FORENSICS-Labs/assets/85455463/d6f8d8dd-e6ac-4d28-a4fa-f90f7bf07f75)
 
-  - Click : FINISH
-  - Click : ADD
+  - Click : `FINISH`
+  - Click : `ADD`
 
 ![image](https://github.com/NANDITHA90/CYBER-FORENSICS-Labs/assets/85455463/bdf5a5e5-61f1-4ac3-997e-43db88a11b53)
 
-  - Select : Raw
+  - Select : `Raw`
 
 ![image](https://github.com/NANDITHA90/CYBER-FORENSICS-Labs/assets/85455463/4c962cbb-ac01-4385-8176-566bc0988157)
 
-  - Add Details
+  - **Add** Details
 
 ![image](https://github.com/NANDITHA90/CYBER-FORENSICS-Labs/assets/85455463/ee35567c-59dc-44ad-89e5-36a49d6fdeb4)
 
-  - Select Image Destination
+  - Select **Image Destination**
 
 ![image](https://github.com/NANDITHA90/CYBER-FORENSICS-Labs/assets/85455463/db681d68-60f4-4a4c-9869-fdfc139f52ce)
 
-  - Image Destination got Added 
+  - Image Destination got **Added** 
 
 ![image](https://github.com/NANDITHA90/CYBER-FORENSICS-Labs/assets/85455463/a9d68648-5b6c-48c8-9d64-34c856646837)
 
@@ -68,7 +68,21 @@
 
 > Creating Disk Image can take some time.
 
+![image](https://github.com/NANDITHA90/CYBER-FORENSICS-Labs/assets/85455463/03838d0e-815f-4ba9-968f-cdcbde8773df)
 
+  - **Verifying**
+
+![image](https://github.com/NANDITHA90/CYBER-FORENSICS-Labs/assets/85455463/b4e834eb-cc5c-47bd-b730-ff6b1ee28bb9)
+
+> **MATCH**
+
+- We can also observe a **TEXT Document** in the Destination Folder in which we have saved
+
+![image](https://github.com/NANDITHA90/CYBER-FORENSICS-Labs/assets/85455463/13efe5d2-f924-442a-b672-6c629f581526)
+
+- **Destination Folder**
+
+![image](https://github.com/NANDITHA90/CYBER-FORENSICS-Labs/assets/85455463/171ae8f3-35bd-4419-a565-e2f128f88d91)
 
 
 
