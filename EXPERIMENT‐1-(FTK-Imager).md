@@ -21,8 +21,6 @@
 
 ![image](https://github.com/NANDITHA90/CYBER-FORENSICS-Labs/assets/85455463/a46de2b5-650d-403b-872b-b6b5aca162eb)
 
-- Steps 
-
   - Go to : `File`
 
 ![image](https://github.com/NANDITHA90/CYBER-FORENSICS-Labs/assets/85455463/831402c5-2725-46ef-85ec-ff5b7eb885ab)
@@ -72,6 +70,8 @@
 
   - **Verifying**
 
+> Drive/Image Verify Results -----> Calculates the Hash Value & Checks the Integrity (SHA1 / MD5)
+
 ![image](https://github.com/NANDITHA90/CYBER-FORENSICS-Labs/assets/85455463/b4e834eb-cc5c-47bd-b730-ff6b1ee28bb9)
 
 > **MATCH**
@@ -86,13 +86,48 @@
 
 
 
+## (b) Image Mounting
 
+  - Go to : `File`
 
+![image](https://github.com/NANDITHA90/CYBER-FORENSICS-Labs/assets/85455463/3b18d297-d189-4ebe-b2d0-e98c93bd869d)
 
+  - Select : `Image Mounting`
 
+![image](https://github.com/NANDITHA90/CYBER-FORENSICS-Labs/assets/85455463/125d0ddd-79d9-4528-8aba-c67bb05e3826)
 
+> Browse for the File
 
+> Select  : `VN.001`
 
+![image](https://github.com/NANDITHA90/CYBER-FORENSICS-Labs/assets/85455463/5e100372-af6b-4f83-ab6d-fe22168e611e)
 
+> Click : `Open`
+
+- Now, We can observe that it got added.
+
+- **Mount** it now.
+
+![image](https://github.com/NANDITHA90/CYBER-FORENSICS-Labs/assets/85455463/8394c76a-6f6a-4a2d-a05a-f511ca1b4c2b)
+
+- It Got Mounted
+
+![image](https://github.com/NANDITHA90/CYBER-FORENSICS-Labs/assets/85455463/50e5fdd9-224b-4099-9848-e842d261b186)
+
+- Now, We can Check : `This PC`
+
+![image](https://github.com/NANDITHA90/CYBER-FORENSICS-Labs/assets/85455463/38babd90-e842-4720-8a65-69749730205f)
+
+- Go to : `[root]`
+
+![image](https://github.com/NANDITHA90/CYBER-FORENSICS-Labs/assets/85455463/13d646af-b5b4-4314-959a-8f828bb68b77)
+
+- In the `[root]` Folder
+
+> The Images in Pen-drive are available here.
+
+> These files **cannot be Deleted**
+
+![image](https://github.com/NANDITHA90/CYBER-FORENSICS-Labs/assets/85455463/942e3df4-f461-44d8-b0d3-488049217622)
 
 
