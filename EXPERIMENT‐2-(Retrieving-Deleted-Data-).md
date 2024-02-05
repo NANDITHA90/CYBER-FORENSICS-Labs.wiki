@@ -22,13 +22,16 @@
 
 ### (d) Drive
 
-- Select : `F:\ - [FAT32]`
+- Select : `F:\ - RVG [FAT32]`
 
-> This Drive is the **Newly Created Drive**
+> This is the Drive from which you'll be getting the Deleted data.
 
-![image](https://github.com/NANDITHA90/CYBER-FORENSICS-Labs/assets/85455463/09fc6101-a5ff-4b9c-a4bc-bc46c5eacba3)
+![image](https://github.com/NANDITHA90/CYBER-FORENSICS-Labs/assets/85455463/df3d7747-8f08-4043-b338-ad0ec4e9e652)
 
 > Click : **FINISH**
+
+- Now in the `Evidence Tree`, We can observe the **Deleted files**
+
 
 
 
