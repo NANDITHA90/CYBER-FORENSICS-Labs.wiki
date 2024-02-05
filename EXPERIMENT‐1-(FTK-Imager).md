@@ -1,3 +1,16 @@
+***
+
+**V NANDITHA**
+
+**CB.SC.P2CS23018**
+
+
+***
+
+
+
+
+
 # DISK IMAGING USING FTK IMAGER
 
 - Copying image from **SOURCE(S)** to a **TARGET(T)** Device`     :    `**(S)--------------------COPY IMG-------------------->(T)**
