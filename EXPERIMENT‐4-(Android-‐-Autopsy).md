@@ -102,7 +102,7 @@
 
 ### TASk-1 - What is the most recently installed app? 
 
-> Recently Installed App : **USNA**
+> Recently Installed App : `USNA`
 
 ![image](https://github.com/NANDITHA90/CYBER-FORENSICS-Labs/assets/85455463/0c769862-4470-4b39-8990-e93dd61c68cd)
 
