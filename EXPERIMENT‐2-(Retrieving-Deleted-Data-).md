@@ -26,12 +26,13 @@
 
 > This is the Drive from which you'll be getting the Deleted data.
 
-![image](https://github.com/NANDITHA90/CYBER-FORENSICS-Labs/assets/85455463/df3d7747-8f08-4043-b338-ad0ec4e9e652)
+![image](https://github.com/NANDITHA90/CYBER-FORENSICS-Labs/assets/85455463/13f9ee1b-5d21-4182-83bd-607b17d65926)
 
 > Click : **FINISH**
 
 - Now in the `Evidence Tree`, We can observe the **Deleted files**
 
+![image](https://github.com/NANDITHA90/CYBER-FORENSICS-Labs/assets/85455463/bfbc0e7a-40b1-4937-84ad-d47a7e66f80a)
 
 
 
