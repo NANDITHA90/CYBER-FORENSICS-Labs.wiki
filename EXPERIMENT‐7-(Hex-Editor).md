@@ -150,7 +150,8 @@
 
 - The Image that was earlier deleted : **RECOVERED**
 
-![image](https://github.com/NANDITHA90/CYBER-FORENSICS-Labs/assets/85455463/b81c7b99-55f2-47ef-8783-29949542c311)
+![image](https://github.com/NANDITHA90/CYBER-FORENSICS-Labs/assets/85455463/03cc9467-e2b6-494a-9500-a92beb92e8f3)
+
 
 > RECOVERED
 
