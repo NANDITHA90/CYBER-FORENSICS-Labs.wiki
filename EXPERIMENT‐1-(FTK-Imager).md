@@ -80,7 +80,7 @@
 
 ![image](https://github.com/NANDITHA90/CYBER-FORENSICS-Labs/assets/85455463/13efe5d2-f924-442a-b672-6c629f581526)
 
-- **Destination Folder**
+- **Destination Folder**  ---> **Disk Images**
 
 ![image](https://github.com/NANDITHA90/CYBER-FORENSICS-Labs/assets/85455463/171ae8f3-35bd-4419-a565-e2f128f88d91)
 
