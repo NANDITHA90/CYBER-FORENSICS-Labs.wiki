@@ -50,7 +50,12 @@
 
 - `CTRl+f` > Find : `89 50 4E 47` ------> `le2fa2dl0`
 
-- `CTRl+f` > Find : `89 50 4E 47` ------> `le2fa2ea0`
+![image](https://github.com/NANDITHA90/CYBER-FORENSICS-Labs/assets/85455463/f49ec830-a28d-41be-a30d-f5a71b87ceeb)
+
+- `CTRl+f` > Find : `60 82` ------> `le2fa2ea0`
+
+![image](https://github.com/NANDITHA90/CYBER-FORENSICS-Labs/assets/85455463/48d7dd03-493e-4a17-85af-158bdcff107c)
+
 
 > Now Highlight the Start OFFSET till the End OFFSET
 
