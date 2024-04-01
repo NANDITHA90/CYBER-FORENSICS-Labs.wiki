@@ -171,11 +171,17 @@ sha256sum test.img > test.img.sha256`
 
   - From the Displayed Disks, select a Disk which you want to Wipe 
 
+![image](https://github.com/NANDITHA90/CYBER-FORENSICS-Labs/assets/85455463/3d6afd7a-2c6f-4a8c-babb-4b1000904a11)
+
+
 ### Select the Disk
 
-- `dc3dd wipe=/dev/sdb`
+- `dc3dd wipe=/dev/sdb1`
 
   - `wipe` -----> Command used to Wipe out the Data Completely (With No Recovery)
+
+![image](https://github.com/NANDITHA90/CYBER-FORENSICS-Labs/assets/85455463/f1df3edd-0acf-4487-ad7f-9496e1ca8147)
+
 
 ### Wipe Out Using Pattern
 
