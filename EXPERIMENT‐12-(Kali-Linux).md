@@ -173,6 +173,9 @@ sha256sum test.img > test.img.sha256`
 
 ![image](https://github.com/NANDITHA90/CYBER-FORENSICS-Labs/assets/85455463/3d6afd7a-2c6f-4a8c-babb-4b1000904a11)
 
+![image](https://github.com/NANDITHA90/CYBER-FORENSICS-Labs/assets/85455463/f1df3edd-0acf-4487-ad7f-9496e1ca8147)
+
+
 
 ### Select the Disk
 
@@ -180,7 +183,7 @@ sha256sum test.img > test.img.sha256`
 
   - `wipe` -----> Command used to Wipe out the Data Completely (With No Recovery)
 
-![image](https://github.com/NANDITHA90/CYBER-FORENSICS-Labs/assets/85455463/f1df3edd-0acf-4487-ad7f-9496e1ca8147)
+![image](https://github.com/NANDITHA90/CYBER-FORENSICS-Labs/assets/85455463/d1ba3aa0-0a65-4867-9375-00afaddf0248)
 
 
 ### Wipe Out Using Pattern
@@ -188,6 +191,11 @@ sha256sum test.img > test.img.sha256`
 - `dc3dd wipe=/dev/sdb pat=00011`
 
   - `pat=00011` -----> Over-Writes the Selected Disk with this Pattern 
+
+![image](https://github.com/NANDITHA90/CYBER-FORENSICS-Labs/assets/85455463/aa541f93-c377-4f5e-b5bf-6356e46d906f)
+
+![image](https://github.com/NANDITHA90/CYBER-FORENSICS-Labs/assets/85455463/43efc372-a076-438e-b825-e2cd4efb437e)
+
 
 > We can also Over-Write the File with Text
 >
