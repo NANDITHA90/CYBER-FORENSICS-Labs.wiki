@@ -71,6 +71,9 @@
 
 ![image](https://github.com/NANDITHA90/CYBER-FORENSICS-Labs/assets/85455463/4bcee97a-de32-4838-91e3-251db08f234a)
 
+![image](https://github.com/NANDITHA90/CYBER-FORENSICS-Labs/assets/85455463/491cedb0-32d1-4a4d-a9ce-415d335431fa)
+
+
 > - When you Select **Linux DD Raw** Image 
 >
 >   - It'll give a Single DD file (`.dd` File)
@@ -90,6 +93,23 @@
 - We also got the `HASH Value` of the Created Image file
 
 ![image](https://github.com/NANDITHA90/CYBER-FORENSICS-Labs/assets/85455463/8aa2be56-07fd-40bd-897a-3e08a6a30197)
+
+> `B1.info` File Created
+
+![image](https://github.com/NANDITHA90/CYBER-FORENSICS-Labs/assets/85455463/15b359a0-5739-4e93-91ae-9b0d66a6a965)
+![image](https://github.com/NANDITHA90/CYBER-FORENSICS-Labs/assets/85455463/78a6e236-51c6-4193-a22a-1ff856aaac34)
+
+
+- Other Created Files' **HASH** Value
+
+![image](https://github.com/NANDITHA90/CYBER-FORENSICS-Labs/assets/85455463/1022a4c0-1654-45b7-a61d-32eb6258e8ba)
+
+![image](https://github.com/NANDITHA90/CYBER-FORENSICS-Labs/assets/85455463/e94bfb87-8d0b-4a7c-9303-a4653fbc9ccc)
+
+ > `B2.info` File Created
+
+![image](https://github.com/NANDITHA90/CYBER-FORENSICS-Labs/assets/85455463/98d1ba52-da92-4655-84b8-ed001f8c89ba)
+![image](https://github.com/NANDITHA90/CYBER-FORENSICS-Labs/assets/85455463/e0ef9b79-42a4-495e-a150-d6520a707644)
 
 
 ***
