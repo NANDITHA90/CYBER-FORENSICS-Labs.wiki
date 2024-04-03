@@ -208,6 +208,11 @@ sha256sum test.img > test.img.sha256`
 >     - s - Second Hexadecimal
 >     - i - Data Pattern Increments with the Sector
 
+- Using Other Pattern
+
+  - `dc3dd wipe=/dev/sdb1 tpat=cfsi`
+
+![image](https://github.com/NANDITHA90/CYBER-FORENSICS-Labs/assets/85455463/15255cc7-86e8-4a61-a768-72d1c7a4eebc)
 
 
 
