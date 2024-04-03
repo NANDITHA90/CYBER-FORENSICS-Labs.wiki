@@ -87,7 +87,12 @@
 
 ![image](https://github.com/NANDITHA90/CYBER-FORENSICS-Labs/assets/85455463/82daa797-4e0a-4dda-ac12-8f98f1043e0a)
 
+- We also got the `HASH Value` of the Created Image file
 
+![image](https://github.com/NANDITHA90/CYBER-FORENSICS-Labs/assets/85455463/8aa2be56-07fd-40bd-897a-3e08a6a30197)
+
+
+***
 
 
 
