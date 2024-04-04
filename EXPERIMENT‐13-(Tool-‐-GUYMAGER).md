@@ -9,7 +9,9 @@
 
 # GUYMAGER
 
-- Guymager is a Kali Linux GUI Tool, it can perform both Disk Imaging as well as Disk Cloning
+- Guymager is a **Forensic Imaging Tool** used primarily for creating **Forensic Images** of storage devices such as **hard drives**, **USB drives**, **memory cards**, and **disk partitions**. 
+- It is designed to create bitwise images of storage media, ensuring a precise and complete copy of the original data.
+- Guymager is a Kali Linux GUI Tool, it can perform both Disk Imaging as well as Disk Cloning.
 
   - Disk Imaging : 
 
