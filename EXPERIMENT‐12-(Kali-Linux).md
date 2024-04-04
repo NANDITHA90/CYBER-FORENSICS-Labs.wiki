@@ -220,7 +220,7 @@ sha256sum test.img > test.img.sha256`
 
 ![image](https://github.com/NANDITHA90/CYBER-FORENSICS-Labs/assets/85455463/ff4b741a-4f3d-434f-ab98-237398919f6a)
 
-> WIPD OUT
+> WIPED OUT
 
 ![image](https://github.com/NANDITHA90/CYBER-FORENSICS-Labs/assets/85455463/caed3817-1d13-4973-872d-937ac394cf26)
 
