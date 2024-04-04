@@ -57,7 +57,7 @@
 
 ![image](https://github.com/NANDITHA90/CYBER-FORENSICS-Labs/assets/85455463/d97ec6a0-60e0-43e8-a374-ce84c11af375)
 
-## Acquiring Image
+### ACQUIRING IMAGE
 
 ![image](https://github.com/NANDITHA90/CYBER-FORENSICS-Labs/assets/85455463/a1e2df85-ec2e-4126-ac41-c9a80307ecf9)
 
@@ -90,7 +90,7 @@
 
 ![image](https://github.com/NANDITHA90/CYBER-FORENSICS-Labs/assets/85455463/82daa797-4e0a-4dda-ac12-8f98f1043e0a)
 
-## Checking HASH
+### CHECKING HASH
 
 - We also got the `HASH Value` of the Created Image file
 
