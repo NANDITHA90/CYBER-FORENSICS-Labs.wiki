@@ -115,6 +115,12 @@
 ![image](https://github.com/NANDITHA90/CYBER-FORENSICS-Labs/assets/85455463/98d1ba52-da92-4655-84b8-ed001f8c89ba)
 ![image](https://github.com/NANDITHA90/CYBER-FORENSICS-Labs/assets/85455463/e0ef9b79-42a4-495e-a150-d6520a707644)
 
+- **Verification and Integrity Checking** : 
+
+  - After creating a forensic image, **Guymager** can perform **verification and integrity checks** to ensure the **accuracy** and **integrity** of the image. 
+
+  - This involves **comparing** the **checksums** of the original device and the **forensic image** to **confirm** that they **match**, indicating a **successful and reliable imaging process**.
+
 
 ***
 
