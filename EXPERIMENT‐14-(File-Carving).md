@@ -146,6 +146,8 @@
 
 > Under File Extension `png`, we can see **2 Files Extracted**
 
+![image](https://github.com/NANDITHA90/CYBER-FORENSICS-Labs/assets/85455463/21cbae84-41ea-4394-909f-c05a8dad862f)
+
 ![image](https://github.com/NANDITHA90/CYBER-FORENSICS-Labs/assets/85455463/6dbc0388-4f5d-46dd-8b48-813380dbca1c)
 
 > FINISHED
