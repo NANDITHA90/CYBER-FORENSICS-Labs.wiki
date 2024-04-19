@@ -10,15 +10,23 @@
 
 - Open-Source Memory Forensics Framework
 
+### Download 
+
 ![image](https://github.com/NANDITHA90/CYBER-FORENSICS-Labs/assets/85455463/8fb960c4-4981-4955-af63-19f9a2215feb)
+
+### Extract
 
 > Extract the file 
 
 ![Screenshot 2024-04-19 120746](https://github.com/NANDITHA90/CYBER-FORENSICS-Labs/assets/85455463/d687d8a1-1f75-49c5-8e61-8bdaeab8a89b)
 
+### Checking
+
 - Enter the Directory and Check the Available files
 
 ![Screenshot 2024-04-19 115627](https://github.com/NANDITHA90/CYBER-FORENSICS-Labs/assets/85455463/cc344fb1-c608-49de-ad84-d02aff11120f)
+
+### Execute
 
 - COMMAND :
 
