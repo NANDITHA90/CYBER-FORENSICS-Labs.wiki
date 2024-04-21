@@ -37,9 +37,19 @@
 >    - `-f sample.vmem` - Specifies the **memory dump file** (sample.vmem) to be analyzed. This is the file from which Volatility will extract information.
 >    - `windows.pstree` - Specifies the plugin to be executed. `windows.pstree` is a Volatility plugin used to display process tree information on Windows systems. 
 
-![image](https://github.com/NANDITHA90/CYBER-FORENSICS-Labs/assets/85455463/60eb7fd4-f250-408e-899a-d0e4a3da1bde)
+### `SAMPLE.VMEM` FILE
 
+![image](https://github.com/NANDITHA90/CYBER-FORENSICS-Labs/assets/85455463/60eb7fd4-f250-408e-899a-d0e4a3da1bde)
 
 > - Analyzes the memory dump file sample.vmem and use the windows.pstree plugin to generate and display a process tree of the Windows system that was captured in the memory dump.
 >
 > - Helpful to understand what's happening between processes running on a Windows system at the time the memory dump was taken.
+
+### `BOB.VMEM` FILE
+
+![image](https://github.com/NANDITHA90/CYBER-FORENSICS-Labs/assets/85455463/5266a190-5bed-41fe-a001-a113263d0b76)
+
+
+***
+
+
